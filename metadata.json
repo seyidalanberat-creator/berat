@@ -1,0 +1,6 @@
+{
+  "name": "DX-Ball: Tuğla Kırma",
+  "description": "Klasik DX-Ball tarzında profesyonel tuğla kırma oyunu. Fare veya ok tuşlarıyla raketi yönet, her tuğlada 10 puan kazan ve tüm seviyeleri tamamla.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
